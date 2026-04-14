@@ -1,0 +1,1671 @@
+read config from config.txt
+Loaded config file successfully.
+is_test 0
+is_train 1
+device-x gpu
+device cuda:0
+dict_dir ./
+word_freq_cutoff 1
+model_dir ./
+ext_word_emb_full_path /home16T/ljj/3-biaffine-taketurn-2paper/data/giga.bin
+ext_word_dict_full_path /home16T/ljj/3-biaffine-taketurn-2paper/data/extwords.txt
+inst_num_max -1
+max_bucket_num 80
+sent_num_one_batch 50
+word_num_one_batch 512
+is_shared_lstm 1
+is_gate_lstm 0
+is_diff_loss 1
+is_domain_emb 1
+is_adversary 1
+is_multi 0
+is_charlstm 1
+model_eval_num 0
+data_dir /home16T/ljj/2-biaffine-alignadv-1paper/exp-conll-align+adv/ud
+train_files /home16T/ljj/2-biaffine-alignadv-1paper/exp-conll-align+adv/ud/ch-ud-train.conllu:/home16T/ljj/2-biaffine-alignadv-1paper/exp-conll-align+adv/ud/vi-ud-train.conllu
+dev_files /home16T/ljj/2-biaffine-alignadv-1paper/exp-conll-align+adv/ud/vi-ud-dev.conllu
+test_files /home16T/ljj/2-biaffine-alignadv-1paper/exp-conll-align+adv/ud/vi-ud-test.conllu
+unlabel_train_files /home/liying/parser/data/ud/unlabal/vi-unlabel-train.txt
+is_dictionary_exist 1
+train_max_eval_num 1000
+save_model_after_eval_num 1
+train_stop_after_eval_num_no_improve 100
+eval_every_update_step_num 112
+lstm_layer_num 3
+word_emb_dim 100
+tag_emb_dim 100
+domain_emb_dim 8
+domain_size 4
+emb_dropout_ratio 0.33
+lstm_hidden_dim 400
+lstm_input_dropout_ratio 0.33
+lstm_hidden_dropout_ratio_for_next_timestamp 0.33
+mlp_output_dim_arc 500
+mlp_output_dim_rel 100
+mlp_input_dropout_ratio 0.33
+mlp_output_dropout_ratio 0.33
+learning_rate 1e-4
+decay .75
+decay_steps 5000
+beta_1 .9
+beta_2 .98
+epsilon 1e-12
+clip 5.0
+adversary_lambda_loss 1
+diff_bate_loss 0.01
+random_seeds =  [1540422239, 405590318, 497922391, 145919250]
+self._file_name_short lign+adv_ud_ch-ud-train.conllu
+self._domain_id 1
+Reading lign+adv_ud_ch-ud-train.conllu done: 3996 instances
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  0 218 11 5 0
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  1 239 13 6 5
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  2 148 14 4 11
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  3 165 15 5 15
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  4 166 16 5 20
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  5 217 17 7 25
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  6 180 18 6 32
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  7 169 19 6 38
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  8 153 20 6 44
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  9 146 21 6 50
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  10 148 22 6 56
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  11 144 23 6 62
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  12 143 24 7 68
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  13 124 25 6 75
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  14 130 26 7 81
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  15 121 27 6 88
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  16 95 28 5 94
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  17 102 29 6 99
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  18 97 30 6 105
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  19 88 31 5 111
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  20 76 32 5 116
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  21 77 33 5 121
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  22 83 34 6 126
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  23 62 35 4 132
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  24 98 37 7 136
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  25 54 38 4 143
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  26 90 40 7 147
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  27 81 42 7 154
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  28 64 44 6 161
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  29 59 46 5 167
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  30 47 48 4 172
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  31 52 51 5 176
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  32 40 55 4 181
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  33 42 60 5 185
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  34 31 66 4 190
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  35 30 74 4 194
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  36 17 99 3 198
+lign+adv_ud_ch-ud-train.conllu can provide 201 batches in total with 37 buckets
+self._file_name_short lign+adv_ud_vi-ud-train.conllu
+self._domain_id 2
+Reading lign+adv_ud_vi-ud-train.conllu done: 1400 instances
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  0 269 9 6 0
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  1 141 11 3 6
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  2 135 13 3 9
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  3 159 15 5 12
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  4 146 17 5 17
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  5 81 18 3 22
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  6 128 20 5 25
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  7 140 22 6 30
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  8 105 24 5 36
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  9 96 26 5 41
+lign+adv_ud_vi-ud-train.conllu can provide 46 batches in total with 10 buckets
+Loading dict words done: 8795 keys; unknown-id=1
+Loading dict chars done: 2820 keys; unknown-id=1
+Loading dict postags done: 19 keys; unknown-id=1
+Loading dict labels done: 44 keys; unknown-id=-1
+Loading dict ext_words done: 372849 keys; unknown-id=1
+self._file_name_short -align+adv_ud_vi-ud-dev.conllu
+self._domain_id 2
+Reading -align+adv_ud_vi-ud-dev.conllu done: 800 instances
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  0 150 9 3 0
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  1 118 12 3 3
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  2 90 14 2 6
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  3 110 16 3 8
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  4 83 18 3 11
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  5 79 20 3 14
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  6 53 22 2 17
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  7 66 24 3 19
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  8 51 26 3 22
+-align+adv_ud_vi-ud-dev.conllu can provide 25 batches in total with 9 buckets
+self._file_name_short align+adv_ud_vi-ud-test.conllu
+self._domain_id 2
+Reading align+adv_ud_vi-ud-test.conllu done: 800 instances
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  0 170 10 4 0
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  1 110 13 3 4
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  2 89 15 3 7
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  3 101 17 3 10
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  4 86 19 3 13
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  5 67 21 3 16
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  6 77 23 3 19
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  7 58 25 3 22
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  8 42 26 2 25
+align+adv_ud_vi-ud-test.conllu can provide 27 batches in total with 9 buckets
+numeralizing [and pad if use-bucket] all instances in all datasets
+init models
+100 768
+Orthogonal pretrainer loss: 5.72e-28
+Some weights of the model checkpoint at /home16T/ljj/model/xlm-roberta-base were not used when initializing XLMRobertaForMaskedLM: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+- This IS expected if you are initializing XLMRobertaForMaskedLM from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing XLMRobertaForMaskedLM from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of the model checkpoint at /home16T/ljj/model/xlm-roberta-base were not used when initializing XLMRobertaForMaskedLM: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+- This IS expected if you are initializing XLMRobertaForMaskedLM from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing XLMRobertaForMaskedLM from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+2820
+------load fasttext model-------
+load fasttext_zh success!
+load fasttext_vi success!
+------Wechsel initialization is running------
+source and target dimension's min_dim=300
+align_matrix has got, its shape is (300, 300)
+------Wechsel initialization is complete!------
+1600 600
+Orthogonal pretrainer loss: 5.00e+02
+1600 600
+Orthogonal pretrainer loss: 5.00e+02
+1600 1200
+Orthogonal pretrainer loss: 2.00e+02
+1600 1200
+Orthogonal pretrainer loss: 2.00e+02
+1600 1200
+Orthogonal pretrainer loss: 2.00e+02
+1600 1200
+Orthogonal pretrainer loss: 2.00e+02
+1200 800
+Orthogonal pretrainer loss: 2.00e+02
+1 is running
+5 800
+Orthogonal pretrainer loss: 1.62e+03
+2 is running
+3 is running
+begin train
+parser is training on dataset ch:1
+<class 'torch.Tensor'> torch.Size([45, 31])
+parser loss: tensor(5.5349, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.6061, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:2
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.59it/s]100%|██████████| 1/1 [00:00<00:00,  4.58it/s]
+Matching token found for 905 of 990 tokens.
+parser loss: tensor(5.0754, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.6581, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:3
+<class 'torch.Tensor'> torch.Size([89, 36])
+parser loss: tensor(5.5374, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.6695, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:4
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.67it/s]100%|██████████| 1/1 [00:00<00:00,  4.66it/s]
+Matching token found for 995 of 1080 tokens.
+parser loss: tensor(4.9848, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.6706, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:5
+<class 'torch.Tensor'> torch.Size([133, 36])
+parser loss: tensor(5.5199, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.6894, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:6
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.27it/s]100%|██████████| 1/1 [00:00<00:00,  5.26it/s]
+Matching token found for 861 of 945 tokens.
+parser loss: tensor(4.9720, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.7004, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:7
+<class 'torch.Tensor'> torch.Size([177, 37])
+parser loss: tensor(5.5272, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.6962, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:8
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.96it/s]100%|██████████| 1/1 [00:00<00:00,  4.95it/s]
+Matching token found for 989 of 1080 tokens.
+parser loss: tensor(4.9947, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.7445, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:9
+<class 'torch.Tensor'> torch.Size([219, 37])
+parser loss: tensor(5.4905, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.7328, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:10
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.32it/s]100%|██████████| 1/1 [00:00<00:00,  5.32it/s]
+Matching token found for 859 of 945 tokens.
+parser loss: tensor(4.9444, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.7533, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:11
+<class 'torch.Tensor'> torch.Size([259, 37])
+parser loss: tensor(5.7796, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.7993, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:12
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.87it/s]100%|██████████| 1/1 [00:00<00:00,  4.86it/s]
+Matching token found for 878 of 968 tokens.
+parser loss: tensor(4.9991, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.7723, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:13
+<class 'torch.Tensor'> torch.Size([299, 37])
+parser loss: tensor(5.7572, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.9523, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:14
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.75it/s]100%|██████████| 1/1 [00:00<00:00,  4.74it/s]
+Matching token found for 1126 of 1222 tokens.
+parser loss: tensor(5.4816, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.9254, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:15
+<class 'torch.Tensor'> torch.Size([339, 37])
+parser loss: tensor(5.6911, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.9960, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:16
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.42it/s]100%|██████████| 1/1 [00:00<00:00,  4.41it/s]
+Matching token found for 1077 of 1175 tokens.
+parser loss: tensor(5.4037, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.1234, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:17
+<class 'torch.Tensor'> torch.Size([379, 40])
+parser loss: tensor(5.6288, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.0804, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:18
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.26it/s]100%|██████████| 1/1 [00:00<00:00,  5.25it/s]
+Matching token found for 1027 of 1128 tokens.
+parser loss: tensor(5.2088, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.4727, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:19
+<class 'torch.Tensor'> torch.Size([419, 40])
+parser loss: tensor(5.4175, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.5240, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:20
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  3.95it/s]100%|██████████| 1/1 [00:00<00:00,  3.95it/s]
+Matching token found for 1199 of 1305 tokens.
+parser loss: tensor(5.2684, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.7657, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:21
+<class 'torch.Tensor'> torch.Size([458, 40])
+parser loss: tensor(5.5774, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(3.0424, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:22
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  3.66it/s]100%|██████████| 1/1 [00:00<00:00,  3.66it/s]
+Matching token found for 1648 of 1755 tokens.
+parser loss: tensor(5.2255, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.6809, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:23
+<class 'torch.Tensor'> torch.Size([495, 41])
+parser loss: tensor(5.6515, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(3.1870, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:24
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.49it/s]100%|██████████| 1/1 [00:00<00:00,  4.49it/s]
+Matching token found for 1344 of 1440 tokens.
+parser loss: tensor(5.2262, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.8994, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:25
+<class 'torch.Tensor'> torch.Size([532, 41])
+parser loss: tensor(5.4877, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.9307, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:26
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.05it/s]100%|██████████| 1/1 [00:00<00:00,  5.04it/s]
+Matching token found for 1004 of 1088 tokens.
+parser loss: tensor(5.4171, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.7564, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:27
+<class 'torch.Tensor'> torch.Size([569, 42])
+parser loss: tensor(5.4627, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.5552, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:28
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.33it/s]100%|██████████| 1/1 [00:00<00:00,  6.32it/s]
+Matching token found for 912 of 992 tokens.
+parser loss: tensor(5.3777, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.6876, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:29
+<class 'torch.Tensor'> torch.Size([606, 42])
+parser loss: tensor(5.4919, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.4376, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:30
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.17it/s]100%|██████████| 1/1 [00:00<00:00,  5.16it/s]
+Matching token found for 908 of 992 tokens.
+parser loss: tensor(5.3982, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.6197, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:31
+<class 'torch.Tensor'> torch.Size([639, 42])
+parser loss: tensor(5.5601, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.6841, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:32
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  3.96it/s]100%|██████████| 1/1 [00:00<00:00,  3.96it/s]
+Matching token found for 882 of 960 tokens.
+parser loss: tensor(5.3660, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.9412, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:33
+<class 'torch.Tensor'> torch.Size([672, 44])
+parser loss: tensor(5.4650, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.4216, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:34
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.00it/s]100%|██████████| 1/1 [00:00<00:00,  5.00it/s]
+Matching token found for 1004 of 1085 tokens.
+parser loss: tensor(5.3117, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.7897, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:35
+<class 'torch.Tensor'> torch.Size([705, 44])
+parser loss: tensor(5.5618, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.7658, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:36
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.76it/s]100%|██████████| 1/1 [00:00<00:00,  4.75it/s]
+Matching token found for 1056 of 1140 tokens.
+parser loss: tensor(5.4261, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.9028, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:37
+<class 'torch.Tensor'> torch.Size([738, 44])
+parser loss: tensor(5.4799, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.7719, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:38
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.11it/s]100%|██████████| 1/1 [00:00<00:00,  5.11it/s]
+Matching token found for 1084 of 1170 tokens.
+parser loss: tensor(5.4272, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.9011, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:39
+<class 'torch.Tensor'> torch.Size([771, 44])
+parser loss: tensor(5.4011, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.5375, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:40
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.96it/s]100%|██████████| 1/1 [00:00<00:00,  4.95it/s]
+Matching token found for 1008 of 1080 tokens.
+parser loss: tensor(5.3553, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.9583, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:41
+<class 'torch.Tensor'> torch.Size([805, 44])
+parser loss: tensor(5.5947, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.7679, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:42
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.35it/s]100%|██████████| 1/1 [00:00<00:00,  5.34it/s]
+Matching token found for 942 of 1020 tokens.
+parser loss: tensor(5.3262, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.7090, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:43
+<class 'torch.Tensor'> torch.Size([839, 44])
+parser loss: tensor(5.4895, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.8077, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:44
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.64it/s]100%|██████████| 1/1 [00:00<00:00,  5.63it/s]
+Matching token found for 838 of 910 tokens.
+parser loss: tensor(5.2713, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(3.6157, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:45
+<class 'torch.Tensor'> torch.Size([873, 45])
+parser loss: tensor(5.4858, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(3.0757, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:46
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.99it/s]100%|██████████| 1/1 [00:00<00:00,  5.98it/s]
+Matching token found for 982 of 1053 tokens.
+parser loss: tensor(5.4352, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.9183, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:47
+<class 'torch.Tensor'> torch.Size([907, 45])
+parser loss: tensor(5.4109, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.8241, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:48
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.42it/s]100%|██████████| 1/1 [00:00<00:00,  5.41it/s]
+Matching token found for 1088 of 1161 tokens.
+parser loss: tensor(5.4802, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(3.1470, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:49
+<class 'torch.Tensor'> torch.Size([937, 45])
+parser loss: tensor(5.5123, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(3.0788, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:50
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.43it/s]100%|██████████| 1/1 [00:00<00:00,  5.43it/s]
+Matching token found for 898 of 972 tokens.
+parser loss: tensor(5.3024, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(3.5712, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:51
+<class 'torch.Tensor'> torch.Size([968, 46])
+parser loss: tensor(5.4409, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.7898, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:52
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.49it/s]100%|██████████| 1/1 [00:00<00:00,  4.49it/s]
+Matching token found for 946 of 1014 tokens.
+parser loss: tensor(5.5190, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(3.5086, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:53
+<class 'torch.Tensor'> torch.Size([999, 48])
+parser loss: tensor(5.5459, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.5434, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:54
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.87it/s]100%|██████████| 1/1 [00:00<00:00,  5.86it/s]
+Matching token found for 962 of 1040 tokens.
+parser loss: tensor(5.3727, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(3.6812, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:55
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4811, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.6787, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:56
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.91it/s]100%|██████████| 1/1 [00:00<00:00,  4.90it/s]
+Matching token found for 1004 of 1092 tokens.
+parser loss: tensor(5.3522, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(3.5893, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:57
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5374, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.9767, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:58
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.81it/s]100%|██████████| 1/1 [00:00<00:00,  5.80it/s]
+Matching token found for 997 of 1066 tokens.
+parser loss: tensor(5.3823, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(3.1874, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:59
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3962, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.9115, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:60
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.75it/s]100%|██████████| 1/1 [00:00<00:00,  5.74it/s]
+Matching token found for 1047 of 1128 tokens.
+parser loss: tensor(5.3475, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(3.1602, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:61
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3935, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.5870, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:62
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.15it/s]100%|██████████| 1/1 [00:00<00:00,  5.15it/s]
+Matching token found for 1003 of 1080 tokens.
+parser loss: tensor(5.5651, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.7393, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:63
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3906, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.9420, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:64
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.72it/s]100%|██████████| 1/1 [00:00<00:00,  5.71it/s]
+Matching token found for 1029 of 1104 tokens.
+parser loss: tensor(5.4758, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.9825, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:65
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4687, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.7113, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:66
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.88it/s]100%|██████████| 1/1 [00:00<00:00,  5.87it/s]
+Matching token found for 975 of 1056 tokens.
+parser loss: tensor(5.3618, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.6300, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:67
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4708, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.9176, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:68
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.42it/s]100%|██████████| 1/1 [00:00<00:00,  5.41it/s]
+Matching token found for 919 of 984 tokens.
+parser loss: tensor(5.3284, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(3.1622, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:69
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4996, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.6895, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:70
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.73it/s]100%|██████████| 1/1 [00:00<00:00,  4.73it/s]
+Matching token found for 959 of 1032 tokens.
+parser loss: tensor(5.4293, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.9069, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:71
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4554, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.8466, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:72
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.03it/s]100%|██████████| 1/1 [00:00<00:00,  6.02it/s]
+Matching token found for 764 of 820 tokens.
+parser loss: tensor(5.2416, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.9509, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:73
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4769, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(3.0087, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:74
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.04it/s]100%|██████████| 1/1 [00:00<00:00,  6.03it/s]
+Matching token found for 947 of 1008 tokens.
+parser loss: tensor(5.5634, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.7351, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:75
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3664, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.7225, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:76
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.96it/s]100%|██████████| 1/1 [00:00<00:00,  5.95it/s]
+Matching token found for 917 of 987 tokens.
+parser loss: tensor(5.5231, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.7532, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:77
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3641, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.7164, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:78
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.23it/s]100%|██████████| 1/1 [00:00<00:00,  5.22it/s]
+Matching token found for 931 of 1008 tokens.
+parser loss: tensor(5.3967, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.7930, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:79
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.2990, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.5689, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:80
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.18it/s]100%|██████████| 1/1 [00:00<00:00,  5.17it/s]
+Matching token found for 914 of 987 tokens.
+parser loss: tensor(5.3160, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(3.9693, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:81
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3559, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.6226, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:82
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.93it/s]100%|██████████| 1/1 [00:00<00:00,  4.92it/s]
+Matching token found for 987 of 1050 tokens.
+parser loss: tensor(5.3902, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.5676, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:83
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3527, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.4162, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:84
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.43it/s]100%|██████████| 1/1 [00:00<00:00,  6.42it/s]
+Matching token found for 874 of 940 tokens.
+parser loss: tensor(5.4024, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(3.2473, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:85
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3556, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.4214, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:86
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.35it/s]100%|██████████| 1/1 [00:00<00:00,  5.34it/s]
+Matching token found for 1007 of 1080 tokens.
+parser loss: tensor(5.4308, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.7080, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:87
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3495, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.7218, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:88
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.23it/s]100%|██████████| 1/1 [00:00<00:00,  6.22it/s]
+Matching token found for 945 of 1020 tokens.
+parser loss: tensor(5.4193, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(3.0237, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:89
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3492, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.3514, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:90
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.94it/s]100%|██████████| 1/1 [00:00<00:00,  5.93it/s]
+Matching token found for 961 of 1040 tokens.
+parser loss: tensor(5.3799, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.2198, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:91
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3805, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.2803, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:92
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.96it/s]100%|██████████| 1/1 [00:00<00:00,  5.95it/s]
+Matching token found for 991 of 1040 tokens.
+parser loss: tensor(5.4056, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.7485, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:93
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3750, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.0345, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:94
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.80it/s]100%|██████████| 1/1 [00:00<00:00,  4.79it/s]
+Matching token found for 1158 of 1260 tokens.
+parser loss: tensor(4.6550, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.1859, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:95
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3768, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.4751, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:96
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  3.49it/s]100%|██████████| 1/1 [00:00<00:00,  3.49it/s]
+Matching token found for 1647 of 1755 tokens.
+parser loss: tensor(4.5537, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.2339, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:97
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3245, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.9516, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:98
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.91it/s]100%|██████████| 1/1 [00:00<00:00,  4.90it/s]
+Matching token found for 1206 of 1305 tokens.
+parser loss: tensor(4.6024, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.1325, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:99
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5916, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.7259, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:100
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.44it/s]100%|██████████| 1/1 [00:00<00:00,  6.42it/s]
+Matching token found for 943 of 1035 tokens.
+parser loss: tensor(3.9211, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.8512, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:101
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4265, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.7017, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:102
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.80it/s]100%|██████████| 1/1 [00:00<00:00,  6.79it/s]
+Matching token found for 862 of 945 tokens.
+parser loss: tensor(3.8293, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.0071, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:103
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4341, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.8076, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:104
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.66it/s]100%|██████████| 1/1 [00:00<00:00,  6.65it/s]
+Matching token found for 855 of 945 tokens.
+parser loss: tensor(3.8449, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.7881, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:105
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4976, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.0496, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:106
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.53it/s]100%|██████████| 1/1 [00:00<00:00,  5.53it/s]
+Matching token found for 988 of 1080 tokens.
+parser loss: tensor(3.6410, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.7617, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:107
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4025, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.6503, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:108
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.75it/s]100%|██████████| 1/1 [00:00<00:00,  6.74it/s]
+Matching token found for 865 of 945 tokens.
+parser loss: tensor(3.5819, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.8395, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:109
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4496, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.1063, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:110
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.19it/s]100%|██████████| 1/1 [00:00<00:00,  6.17it/s]
+Matching token found for 972 of 1056 tokens.
+parser loss: tensor(3.5755, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(2.0216, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:111
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3748, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.7245, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:112
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.53it/s]100%|██████████| 1/1 [00:00<00:00,  5.52it/s]
+Matching token found for 1088 of 1161 tokens.
+parser loss: tensor(5.2726, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.7194, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:113
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5896, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.6502, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:114
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.06it/s]100%|██████████| 1/1 [00:00<00:00,  6.05it/s]
+Matching token found for 977 of 1053 tokens.
+parser loss: tensor(5.0331, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.6300, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:115
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4430, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.4411, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:116
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.48it/s]100%|██████████| 1/1 [00:00<00:00,  6.47it/s]
+Matching token found for 903 of 972 tokens.
+parser loss: tensor(5.0792, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.7371, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:117
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4217, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.9958, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:118
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.49it/s]100%|██████████| 1/1 [00:00<00:00,  6.48it/s]
+Matching token found for 893 of 960 tokens.
+parser loss: tensor(5.5300, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.8189, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:119
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4079, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.8122, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:120
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.89it/s]100%|██████████| 1/1 [00:00<00:00,  4.89it/s]
+Matching token found for 1217 of 1300 tokens.
+parser loss: tensor(5.4883, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.6095, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:121
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3545, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.7657, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:122
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.40it/s]100%|██████████| 1/1 [00:00<00:00,  6.38it/s]
+Matching token found for 933 of 1000 tokens.
+parser loss: tensor(5.3618, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.7048, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:123
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3134, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.7231, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:124
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.97it/s]100%|██████████| 1/1 [00:00<00:00,  5.96it/s]
+Matching token found for 1008 of 1080 tokens.
+parser loss: tensor(5.3696, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.5847, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:125
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5005, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.9417, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:126
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.71it/s]100%|██████████| 1/1 [00:00<00:00,  5.70it/s]
+Matching token found for 731 of 784 tokens.
+parser loss: tensor(5.4524, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.7633, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:127
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.6039, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.6829, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:128
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.80it/s]100%|██████████| 1/1 [00:00<00:00,  4.80it/s]
+Matching token found for 967 of 1050 tokens.
+parser loss: tensor(4.8374, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.7332, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:129
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4318, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.5034, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:130
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.47it/s]100%|██████████| 1/1 [00:00<00:00,  5.46it/s]
+Matching token found for 1089 of 1170 tokens.
+parser loss: tensor(4.7512, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.6302, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:131
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3980, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.4934, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:132
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.92it/s]100%|██████████| 1/1 [00:00<00:00,  4.92it/s]
+Matching token found for 1031 of 1110 tokens.
+parser loss: tensor(4.7127, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.6029, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:133
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4163, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1722, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:134
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.71it/s]100%|██████████| 1/1 [00:00<00:00,  5.70it/s]
+Matching token found for 1002 of 1080 tokens.
+parser loss: tensor(4.7675, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.8522, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:135
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4885, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.4678, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:136
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.33it/s]100%|██████████| 1/1 [00:00<00:00,  6.31it/s]
+Matching token found for 917 of 988 tokens.
+parser loss: tensor(4.7384, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.4123, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:137
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4178, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.4574, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:138
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.55it/s]100%|██████████| 1/1 [00:00<00:00,  5.54it/s]
+Matching token found for 1075 of 1175 tokens.
+parser loss: tensor(4.1167, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.4354, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:139
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4815, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1282, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:140
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.62it/s]100%|██████████| 1/1 [00:00<00:00,  5.61it/s]
+Matching token found for 1034 of 1128 tokens.
+parser loss: tensor(4.1160, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.2929, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:141
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3916, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1007, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:142
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.27it/s]100%|██████████| 1/1 [00:00<00:00,  5.27it/s]
+Matching token found for 1121 of 1222 tokens.
+parser loss: tensor(4.1975, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.3124, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:143
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4572, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1169, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:144
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.86it/s]100%|██████████| 1/1 [00:00<00:00,  5.84it/s]
+Matching token found for 1004 of 1080 tokens.
+parser loss: tensor(5.1896, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.2570, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:145
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4248, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1243, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:146
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.94it/s]100%|██████████| 1/1 [00:00<00:00,  5.93it/s]
+Matching token found for 913 of 984 tokens.
+parser loss: tensor(5.1196, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.2123, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:147
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5044, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0077, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:148
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.77it/s]100%|██████████| 1/1 [00:00<00:00,  5.76it/s]
+Matching token found for 1034 of 1104 tokens.
+parser loss: tensor(5.2042, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.2193, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:149
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4037, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0568, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:150
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.42it/s]100%|██████████| 1/1 [00:00<00:00,  6.40it/s]
+Matching token found for 958 of 1032 tokens.
+parser loss: tensor(5.1243, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1199, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:151
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4674, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1451, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:152
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.00it/s]100%|██████████| 1/1 [00:00<00:00,  5.99it/s]
+Matching token found for 983 of 1056 tokens.
+parser loss: tensor(5.0712, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.2476, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:153
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.3899, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1120, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:154
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.96it/s]100%|██████████| 1/1 [00:00<00:00,  5.95it/s]
+Matching token found for 817 of 880 tokens.
+parser loss: tensor(5.0197, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1531, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:155
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5401, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0902, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:156
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.93it/s]100%|██████████| 1/1 [00:00<00:00,  4.92it/s]
+Matching token found for 1145 of 1222 tokens.
+parser loss: tensor(4.9306, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0134, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:157
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4609, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.2542, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:158
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.86it/s]100%|██████████| 1/1 [00:00<00:00,  5.85it/s]
+Matching token found for 986 of 1066 tokens.
+parser loss: tensor(4.9874, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0695, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:159
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5799, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9284, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:160
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.73it/s]100%|██████████| 1/1 [00:00<00:00,  5.72it/s]
+Matching token found for 964 of 1040 tokens.
+parser loss: tensor(4.8529, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9893, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:161
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4704, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0215, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:162
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.41it/s]100%|██████████| 1/1 [00:00<00:00,  6.40it/s]
+Matching token found for 936 of 1014 tokens.
+parser loss: tensor(4.8932, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9970, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:163
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4465, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9978, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:164
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.27it/s]100%|██████████| 1/1 [00:00<00:00,  6.26it/s]
+Matching token found for 935 of 1008 tokens.
+parser loss: tensor(5.0135, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1229, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:165
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4465, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9274, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:166
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.48it/s]100%|██████████| 1/1 [00:00<00:00,  6.47it/s]
+Matching token found for 898 of 966 tokens.
+parser loss: tensor(5.0766, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9691, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:167
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4140, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9823, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:168
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.09it/s]100%|██████████| 1/1 [00:00<00:00,  4.08it/s]
+Matching token found for 980 of 1050 tokens.
+parser loss: tensor(5.1206, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0563, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:169
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5426, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0567, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:170
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.45it/s]100%|██████████| 1/1 [00:00<00:00,  4.45it/s]
+Matching token found for 940 of 1008 tokens.
+parser loss: tensor(5.3031, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0666, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:171
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4908, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0585, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:172
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.39it/s]100%|██████████| 1/1 [00:00<00:00,  6.38it/s]
+Matching token found for 916 of 987 tokens.
+parser loss: tensor(5.1697, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0335, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:173
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4661, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1930, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:174
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.13it/s]100%|██████████| 1/1 [00:00<00:00,  6.12it/s]
+Matching token found for 941 of 1008 tokens.
+parser loss: tensor(5.1413, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1357, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:175
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4439, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0623, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:176
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.77it/s]100%|██████████| 1/1 [00:00<00:00,  6.75it/s]
+Matching token found for 879 of 960 tokens.
+parser loss: tensor(4.6664, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1932, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:177
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5530, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0508, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:178
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.86it/s]100%|██████████| 1/1 [00:00<00:00,  4.85it/s]
+Matching token found for 937 of 1024 tokens.
+parser loss: tensor(4.5412, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.2481, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:179
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4738, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1802, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:180
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.89it/s]100%|██████████| 1/1 [00:00<00:00,  5.88it/s]
+Matching token found for 1000 of 1088 tokens.
+parser loss: tensor(4.5525, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1472, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:181
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5109, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0064, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:182
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.19it/s]100%|██████████| 1/1 [00:00<00:00,  6.18it/s]
+Matching token found for 917 of 992 tokens.
+parser loss: tensor(4.4794, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.2891, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:183
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4259, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0703, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:184
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.91it/s]100%|██████████| 1/1 [00:00<00:00,  5.90it/s]
+Matching token found for 1009 of 1085 tokens.
+parser loss: tensor(4.5169, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0824, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:185
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4229, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.2166, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:186
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.53it/s]100%|██████████| 1/1 [00:00<00:00,  4.53it/s]
+Matching token found for 1342 of 1440 tokens.
+parser loss: tensor(4.2885, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1928, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:187
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5441, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.2136, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:188
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.05it/s]100%|██████████| 1/1 [00:00<00:00,  5.04it/s]
+Matching token found for 1198 of 1305 tokens.
+parser loss: tensor(4.2771, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0638, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:189
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5376, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1189, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:190
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  3.67it/s]100%|██████████| 1/1 [00:00<00:00,  3.66it/s]
+Matching token found for 1651 of 1755 tokens.
+parser loss: tensor(4.4608, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1087, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:191
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5561, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9891, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:192
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.78it/s]100%|██████████| 1/1 [00:00<00:00,  5.77it/s]
+Matching token found for 1013 of 1092 tokens.
+parser loss: tensor(4.8848, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0378, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:193
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5549, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0219, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:194
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.24it/s]100%|██████████| 1/1 [00:00<00:00,  5.24it/s]
+Matching token found for 1144 of 1222 tokens.
+parser loss: tensor(4.8735, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0159, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:195
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5609, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.2056, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:196
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.84it/s]100%|██████████| 1/1 [00:00<00:00,  5.83it/s]
+Matching token found for 1016 of 1092 tokens.
+parser loss: tensor(4.8769, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9804, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:197
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4732, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0580, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:198
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.64it/s]100%|██████████| 1/1 [00:00<00:00,  5.63it/s]
+Matching token found for 1014 of 1092 tokens.
+parser loss: tensor(4.7500, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1304, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:199
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5184, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0870, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:200
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.66it/s]100%|██████████| 1/1 [00:00<00:00,  6.65it/s]
+Matching token found for 887 of 960 tokens.
+parser loss: tensor(4.8636, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9253, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:201
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5637, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9621, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:202
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.23it/s]100%|██████████| 1/1 [00:00<00:00,  6.22it/s]
+Matching token found for 940 of 1008 tokens.
+parser loss: tensor(5.0326, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1301, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:203
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5247, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9989, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:204
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.42it/s]100%|██████████| 1/1 [00:00<00:00,  6.41it/s]
+Matching token found for 922 of 987 tokens.
+parser loss: tensor(5.0648, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9549, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:205
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4201, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0172, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:206
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.06it/s]100%|██████████| 1/1 [00:00<00:00,  6.05it/s]
+Matching token found for 979 of 1050 tokens.
+parser loss: tensor(4.9915, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8991, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:207
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4335, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9478, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:208
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.70it/s]100%|██████████| 1/1 [00:00<00:00,  6.69it/s]
+Matching token found for 869 of 945 tokens.
+parser loss: tensor(5.0827, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9867, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:209
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5335, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0520, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:210
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.37it/s]100%|██████████| 1/1 [00:00<00:00,  6.36it/s]
+Matching token found for 944 of 1008 tokens.
+parser loss: tensor(5.0181, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8750, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:211
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.6298, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9894, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:212
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.24it/s]100%|██████████| 1/1 [00:00<00:00,  6.23it/s]
+Matching token found for 916 of 992 tokens.
+parser loss: tensor(4.5249, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8909, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:213
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4458, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0093, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:214
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.00it/s]100%|██████████| 1/1 [00:00<00:00,  5.99it/s]
+Matching token found for 910 of 992 tokens.
+parser loss: tensor(4.3836, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9848, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:215
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.6507, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8774, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:216
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.98it/s]100%|██████████| 1/1 [00:00<00:00,  5.97it/s]
+Matching token found for 876 of 960 tokens.
+parser loss: tensor(4.4558, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8887, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:217
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.6721, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8058, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:218
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.80it/s]100%|██████████| 1/1 [00:00<00:00,  5.79it/s]
+Matching token found for 938 of 1024 tokens.
+parser loss: tensor(4.4768, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9713, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:219
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4860, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9401, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:220
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.98it/s]100%|██████████| 1/1 [00:00<00:00,  5.97it/s]
+Matching token found for 1006 of 1085 tokens.
+parser loss: tensor(4.4060, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8929, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:221
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5381, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9715, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:222
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.59it/s]100%|██████████| 1/1 [00:00<00:00,  5.58it/s]
+Matching token found for 1124 of 1222 tokens.
+parser loss: tensor(4.0412, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0743, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:223
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4642, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9601, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:224
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.38it/s]100%|██████████| 1/1 [00:00<00:00,  5.37it/s]
+Matching token found for 1073 of 1175 tokens.
+parser loss: tensor(3.8819, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1061, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:225
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5501, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9834, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:226
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.43it/s]100%|██████████| 1/1 [00:00<00:00,  5.42it/s]
+Matching token found for 1080 of 1175 tokens.
+parser loss: tensor(4.0207, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.1472, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:227
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4475, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8949, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:228
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.58it/s]100%|██████████| 1/1 [00:00<00:00,  6.57it/s]
+Matching token found for 872 of 940 tokens.
+parser loss: tensor(5.2389, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9063, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:229
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5001, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9895, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:230
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.01it/s]100%|██████████| 1/1 [00:00<00:00,  5.00it/s]
+Matching token found for 1224 of 1300 tokens.
+parser loss: tensor(5.0782, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9089, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:231
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.4770, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9192, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:232
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.39it/s]100%|██████████| 1/1 [00:00<00:00,  6.37it/s]
+Matching token found for 934 of 1000 tokens.
+parser loss: tensor(4.9868, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0099, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:233
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5269, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8601, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:234
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.70it/s]100%|██████████| 1/1 [00:00<00:00,  5.69it/s]
+Matching token found for 1007 of 1080 tokens.
+parser loss: tensor(5.0952, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9380, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:235
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5643, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9366, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:236
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  7.45it/s]100%|██████████| 1/1 [00:00<00:00,  7.44it/s]
+Matching token found for 773 of 832 tokens.
+parser loss: tensor(5.0980, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9902, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:237
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5161, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9511, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:238
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.20it/s]100%|██████████| 1/1 [00:00<00:00,  6.18it/s]
+Matching token found for 915 of 984 tokens.
+parser loss: tensor(4.7724, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9667, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:239
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5200, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9921, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:240
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.90it/s]100%|██████████| 1/1 [00:00<00:00,  5.89it/s]
+Matching token found for 1002 of 1080 tokens.
+parser loss: tensor(4.8852, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9954, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:241
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.6604, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9605, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:242
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.21it/s]100%|██████████| 1/1 [00:00<00:00,  6.19it/s]
+Matching token found for 980 of 1056 tokens.
+parser loss: tensor(4.8784, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8888, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:243
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5833, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8793, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:244
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.56it/s]100%|██████████| 1/1 [00:00<00:00,  5.55it/s]
+Matching token found for 1031 of 1104 tokens.
+parser loss: tensor(4.8147, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8469, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:245
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.6325, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9104, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:246
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.37it/s]100%|██████████| 1/1 [00:00<00:00,  6.36it/s]
+Matching token found for 937 of 1008 tokens.
+parser loss: tensor(4.8173, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9436, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:247
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5820, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.7569, device='cuda:0', grad_fn=<MulBackward0>)
+lign+adv_ud_vi-ud-train.conllu(    1): loss=1729.192 las=1.745, uas=11.591, 231464 (231464) words, 13602 sentences, time=328.197 [2026-04-14, 18:31:17]
+begin evaluate
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:01<00:00,  1.14s/it]100%|██████████| 1/1 [00:01<00:00,  1.14s/it]
+Matching token found for 951 of 1050 tokens.
+parser loss: tensor(3.2728, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.7147, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 0
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  1.05it/s]100%|██████████| 1/1 [00:00<00:00,  1.05it/s]
+Matching token found for 952 of 1050 tokens.
+parser loss: tensor(3.3190, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.7180, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 1
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:01<00:00,  1.04s/it]100%|██████████| 1/1 [00:01<00:00,  1.04s/it]
+Matching token found for 999 of 1100 tokens.
+parser loss: tensor(3.4070, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.7134, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 2
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  1.02it/s]100%|██████████| 1/1 [00:00<00:00,  1.02it/s]
+Matching token found for 993 of 1080 tokens.
+parser loss: tensor(3.9923, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6768, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 3
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:01<00:00,  1.20s/it]100%|██████████| 1/1 [00:01<00:00,  1.21s/it]
+Matching token found for 1065 of 1160 tokens.
+parser loss: tensor(3.9468, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6813, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 4
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  1.00it/s]100%|██████████| 1/1 [00:00<00:00,  1.00it/s]
+Matching token found for 1016 of 1102 tokens.
+parser loss: tensor(3.8853, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6788, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 5
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:01<00:00,  1.31s/it]100%|██████████| 1/1 [00:01<00:00,  1.31s/it]
+Matching token found for 1244 of 1350 tokens.
+parser loss: tensor(4.1459, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6594, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 6
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:01<00:00,  1.33s/it]100%|██████████| 1/1 [00:01<00:00,  1.33s/it]
+Matching token found for 1287 of 1395 tokens.
+parser loss: tensor(4.2782, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6632, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 7
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:01<00:00,  1.30s/it]100%|██████████| 1/1 [00:01<00:00,  1.30s/it]
+Matching token found for 1355 of 1443 tokens.
+parser loss: tensor(4.3528, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6466, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 8
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:01<00:00,  1.11s/it]100%|██████████| 1/1 [00:01<00:00,  1.11s/it]
+Matching token found for 1095 of 1184 tokens.
+parser loss: tensor(4.3793, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6528, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 9
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:01<00:00,  1.24s/it]100%|██████████| 1/1 [00:01<00:00,  1.24s/it]
+Matching token found for 1167 of 1260 tokens.
+parser loss: tensor(4.4693, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6550, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 10
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:01<00:00,  1.06s/it]100%|██████████| 1/1 [00:01<00:00,  1.06s/it]
+Matching token found for 1097 of 1176 tokens.
+parser loss: tensor(4.4751, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6677, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 11
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:01<00:00,  1.09s/it]100%|██████████| 1/1 [00:01<00:00,  1.09s/it]
+Matching token found for 1071 of 1148 tokens.
+parser loss: tensor(4.5150, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6546, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 12
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  1.31it/s]100%|██████████| 1/1 [00:00<00:00,  1.31it/s]
+Matching token found for 803 of 864 tokens.
+parser loss: tensor(4.4569, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6525, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 13
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:01<00:00,  1.18s/it]100%|██████████| 1/1 [00:01<00:00,  1.18s/it]
+Matching token found for 1187 of 1269 tokens.
+parser loss: tensor(4.6001, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6606, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 14
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:01<00:00,  1.02s/it]100%|██████████| 1/1 [00:01<00:00,  1.02s/it]
+Matching token found for 958 of 1026 tokens.
+parser loss: tensor(4.5954, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6476, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 15
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  1.16it/s]100%|██████████| 1/1 [00:00<00:00,  1.16it/s]
+Matching token found for 886 of 950 tokens.
+parser loss: tensor(4.6982, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6595, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 16
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:01<00:00,  1.24s/it]100%|██████████| 1/1 [00:01<00:00,  1.24s/it]
+Matching token found for 1159 of 1242 tokens.
+parser loss: tensor(4.7101, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6501, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 17
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:01<00:00,  1.04s/it]100%|██████████| 1/1 [00:01<00:00,  1.04s/it]
+Matching token found for 1062 of 1144 tokens.
+parser loss: tensor(4.7203, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6513, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 18
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  1.09it/s]100%|██████████| 1/1 [00:00<00:00,  1.09it/s]
+Matching token found for 892 of 968 tokens.
+parser loss: tensor(4.9141, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6368, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 19
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  1.05it/s]100%|██████████| 1/1 [00:00<00:00,  1.05it/s]
+Matching token found for 962 of 1034 tokens.
+parser loss: tensor(4.8988, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6449, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 20
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  1.12it/s]100%|██████████| 1/1 [00:00<00:00,  1.12it/s]
+Matching token found for 891 of 968 tokens.
+parser loss: tensor(4.9597, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6384, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 21
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  1.22it/s]100%|██████████| 1/1 [00:00<00:00,  1.22it/s]
+Matching token found for 818 of 884 tokens.
+parser loss: tensor(4.9816, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6429, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 22
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  1.25it/s]100%|██████████| 1/1 [00:00<00:00,  1.25it/s]
+Matching token found for 796 of 850 tokens.
+parser loss: tensor(5.0261, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6377, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 23
+<class 'torch.Tensor'> torch.Size([1030, 48])
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:01<00:00,  1.17s/it]100%|██████████| 1/1 [00:01<00:00,  1.17s/it]
+Matching token found for 798 of 867 tokens.
+parser loss: tensor(5.0312, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.6602, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 24
+one_batch is none -align+adv_ud_vi-ud-dev.conllu
+Evaluating vi: Batch 25
+-align+adv_ud_vi-ud-dev.conllu(    1): loss=126.596 las=4.108, uas=13.540, 23028 (23028) words, 1600 sentences, time=109.390 [2026-04-14, 18:33:06]
+parser is training on dataset ch:1
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5262, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8444, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:2
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  7.91it/s]100%|██████████| 1/1 [00:00<00:00,  7.89it/s]
+Matching token found for 720 of 780 tokens.
+parser loss: tensor(4.9496, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8758, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:3
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5108, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.7630, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:4
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.35it/s]100%|██████████| 1/1 [00:00<00:00,  5.34it/s]
+Matching token found for 936 of 1020 tokens.
+parser loss: tensor(4.5409, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9270, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:5
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5087, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9247, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:6
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.98it/s]100%|██████████| 1/1 [00:00<00:00,  5.97it/s]
+Matching token found for 1028 of 1110 tokens.
+parser loss: tensor(4.5112, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9358, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:7
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5295, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8789, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:8
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.13it/s]100%|██████████| 1/1 [00:00<00:00,  6.12it/s]
+Matching token found for 974 of 1050 tokens.
+parser loss: tensor(4.5536, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8362, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:9
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5247, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8288, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:10
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.50it/s]100%|██████████| 1/1 [00:00<00:00,  5.49it/s]
+Matching token found for 1093 of 1170 tokens.
+parser loss: tensor(4.5376, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8775, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:11
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5388, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8656, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:12
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.74it/s]100%|██████████| 1/1 [00:00<00:00,  6.72it/s]
+Matching token found for 915 of 988 tokens.
+parser loss: tensor(4.4765, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8456, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:13
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.6307, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8249, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:14
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.55it/s]100%|██████████| 1/1 [00:00<00:00,  5.54it/s]
+Matching token found for 1085 of 1161 tokens.
+parser loss: tensor(5.0249, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8287, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:15
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.6478, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8885, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:16
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.52it/s]100%|██████████| 1/1 [00:00<00:00,  6.50it/s]
+Matching token found for 925 of 999 tokens.
+parser loss: tensor(4.5394, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8699, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:17
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.6155, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.7978, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:18
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.96it/s]100%|██████████| 1/1 [00:00<00:00,  5.95it/s]
+Matching token found for 985 of 1053 tokens.
+parser loss: tensor(4.7052, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8710, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:19
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5485, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8268, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:20
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.39it/s]100%|██████████| 1/1 [00:00<00:00,  6.38it/s]
+Matching token found for 900 of 990 tokens.
+parser loss: tensor(3.4108, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8743, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:21
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.6664, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8200, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:22
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.30it/s]100%|██████████| 1/1 [00:00<00:00,  5.29it/s]
+Matching token found for 989 of 1080 tokens.
+parser loss: tensor(3.3820, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9330, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:23
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5974, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8428, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:24
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.25it/s]100%|██████████| 1/1 [00:00<00:00,  6.23it/s]
+Matching token found for 949 of 1035 tokens.
+parser loss: tensor(3.2953, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0341, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:25
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.6590, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.7013, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:26
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.08it/s]100%|██████████| 1/1 [00:00<00:00,  6.07it/s]
+Matching token found for 951 of 1035 tokens.
+parser loss: tensor(3.2142, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8856, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:27
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.6940, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9162, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:28
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.13it/s]100%|██████████| 1/1 [00:00<00:00,  6.12it/s]
+Matching token found for 992 of 1080 tokens.
+parser loss: tensor(3.3123, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8543, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:29
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.7687, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.7913, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:30
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.73it/s]100%|██████████| 1/1 [00:00<00:00,  6.71it/s]
+Matching token found for 886 of 968 tokens.
+parser loss: tensor(3.2571, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8840, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:31
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.7029, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8018, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:32
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.86it/s]100%|██████████| 1/1 [00:00<00:00,  5.85it/s]
+Matching token found for 1010 of 1092 tokens.
+parser loss: tensor(4.7468, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.7927, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:33
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.7586, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9829, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:34
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.35it/s]100%|██████████| 1/1 [00:00<00:00,  5.34it/s]
+Matching token found for 1140 of 1222 tokens.
+parser loss: tensor(4.7606, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8390, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:35
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5675, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8895, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:36
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.82it/s]100%|██████████| 1/1 [00:00<00:00,  5.81it/s]
+Matching token found for 993 of 1066 tokens.
+parser loss: tensor(4.6340, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8228, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:37
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.7013, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0236, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:38
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.25it/s]100%|██████████| 1/1 [00:00<00:00,  6.24it/s]
+Matching token found for 913 of 988 tokens.
+parser loss: tensor(4.7365, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9152, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:39
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.6691, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9475, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:40
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  6.51it/s]100%|██████████| 1/1 [00:00<00:00,  6.50it/s]
+Matching token found for 864 of 936 tokens.
+parser loss: tensor(4.7042, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9032, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:41
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.6920, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9836, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:42
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  3.74it/s]100%|██████████| 1/1 [00:00<00:00,  3.73it/s]
+Matching token found for 1647 of 1755 tokens.
+parser loss: tensor(4.1929, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0385, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:43
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.6435, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9544, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:44
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.55it/s]100%|██████████| 1/1 [00:00<00:00,  4.54it/s]
+Matching token found for 1338 of 1440 tokens.
+parser loss: tensor(4.0792, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9563, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:45
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5958, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9970, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:46
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.20it/s]100%|██████████| 1/1 [00:00<00:00,  5.19it/s]
+Matching token found for 1161 of 1260 tokens.
+parser loss: tensor(4.1241, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.9726, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:47
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.6425, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8198, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:48
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  5.80it/s]100%|██████████| 1/1 [00:00<00:00,  5.78it/s]
+Matching token found for 1000 of 1080 tokens.
+parser loss: tensor(5.1086, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(0.8742, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset ch:49
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(5.5992, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(1.0011, device='cuda:0', grad_fn=<MulBackward0>)
+parser is training on dataset vi:50
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.88it/s]100%|██████████| 1/1 [00:00<00:00,  4.88it/s]
+Terminated

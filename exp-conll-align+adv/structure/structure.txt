@@ -1,0 +1,76 @@
+InputLayer(
+  (_word_embed): Embedding(8795, 100, padding_idx=0)
+  (linear): Linear(in_features=768, out_features=100, bias=True)
+  (bert_embedding): Bert_Embedding(
+    (bert): XLMRobertaForMaskedLM(
+      (roberta): XLMRobertaModel(
+        (embeddings): XLMRobertaEmbeddings(
+          (word_embeddings): Embedding(250002, 768, padding_idx=1)
+          (position_embeddings): Embedding(514, 768, padding_idx=1)
+          (token_type_embeddings): Embedding(1, 768)
+          (LayerNorm): LayerNorm((768,), eps=1e-05, elementwise_affine=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (encoder): XLMRobertaEncoder(
+          (layer): ModuleList(
+            (0-11): 12 x XLMRobertaLayer(
+              (attention): XLMRobertaAttention(
+                (self): XLMRobertaSdpaSelfAttention(
+                  (query): Linear(in_features=768, out_features=768, bias=True)
+                  (key): Linear(in_features=768, out_features=768, bias=True)
+                  (value): Linear(in_features=768, out_features=768, bias=True)
+                  (dropout): Dropout(p=0.1, inplace=False)
+                )
+                (output): XLMRobertaSelfOutput(
+                  (dense): Linear(in_features=768, out_features=768, bias=True)
+                  (LayerNorm): LayerNorm((768,), eps=1e-05, elementwise_affine=True)
+                  (dropout): Dropout(p=0.1, inplace=False)
+                )
+              )
+              (intermediate): XLMRobertaIntermediate(
+                (dense): Linear(in_features=768, out_features=3072, bias=True)
+                (intermediate_act_fn): GELUActivation()
+              )
+              (output): XLMRobertaOutput(
+                (dense): Linear(in_features=3072, out_features=768, bias=True)
+                (LayerNorm): LayerNorm((768,), eps=1e-05, elementwise_affine=True)
+                (dropout): Dropout(p=0.1, inplace=False)
+              )
+            )
+          )
+        )
+      )
+      (lm_head): XLMRobertaLMHead(
+        (dense): Linear(in_features=768, out_features=768, bias=True)
+        (layer_norm): LayerNorm((768,), eps=1e-05, elementwise_affine=True)
+        (decoder): Linear(in_features=768, out_features=250002, bias=True)
+      )
+    )
+    (scalar_mix): ScalarMix()
+  )
+  (char_emb): CharLSTM(
+    (char_embedding): Embedding(2820, 200, padding_idx=0)
+    (char_lstm): LSTM(200, 50, batch_first=True, bidirectional=True)
+  )
+  (_domain_embed): Embedding(5, 8, padding_idx=0)
+)
+MyLSTM(
+  (f_cells): ModuleList(
+    (0): LSTMCell(200, 400)
+    (1-2): 2 x LSTMCell(800, 400)
+  )
+  (b_cells): ModuleList(
+    (0): LSTMCell(200, 400)
+    (1-2): 2 x LSTMCell(800, 400)
+  )
+)
+MLPLayer(
+  (linear): Linear(in_features=800, out_features=1200, bias=True)
+  (_activate): LeakyReLU(negative_slope=0.1)
+)
+BiAffineLayer (in1_features=500, in2_features=500, out_features=1)
+BiAffineLayer (in1_features=100, in2_features=100, out_features=44)
+ClassificationD(
+  (dropout): Dropout(p=0.3, inplace=False)
+  (linear1): Linear(in_features=800, out_features=5, bias=True)
+)

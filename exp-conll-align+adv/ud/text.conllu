@@ -1,0 +1,12 @@
+0	这样	这样	ADV	ADV	_	6	advmod	_	_
+1	，	，	PUNCT	PUNCT	_	1	punct	_	_
+2	你	你	PRON	PRON	_	6	nsubj	_	_
+3	就	就	ADV	ADV	_	6	advmod	_	_
+4	会	会	AUX	AUX	_	6	aux	_	_
+5	尝到	尝到	VERB	VERB	_	0	root	_	_
+6	泰国人	泰国人	NOUN	NOUN	_	9	nsubj	_	_
+7	死	死	ADV	ADV	_	9	advmod	_	_
+8	爱	爱	NOUN	NOUN	_	11	acl:relcl	_	_
+9	的	的	ADP	ADP	_	9	case	_	_
+10	味道	味道	NOUN	NOUN	_	6	obj	_	_
+11	。	。	PUNCT	PUNCT	_	6	punct	_	_

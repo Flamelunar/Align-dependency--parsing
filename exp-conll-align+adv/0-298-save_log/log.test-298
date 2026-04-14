@@ -1,0 +1,1396 @@
+read config from config.txt
+Loaded config file successfully.
+is_test 1
+is_train 0
+device-x gpu
+device cuda:0
+dict_dir ./
+word_freq_cutoff 1
+model_dir ./
+ext_word_emb_full_path /home/ljj/3-biaffine-taketurn/data/giga.bin
+ext_word_dict_full_path /home/ljj/3-biaffine-taketurn/data/extwords.txt
+inst_num_max -1
+max_bucket_num 80
+sent_num_one_batch 50
+word_num_one_batch 512
+is_shared_lstm 1
+is_gate_lstm 0
+is_diff_loss 1
+is_domain_emb 1
+is_adversary 1
+is_multi 0
+is_charlstm 1
+model_eval_num 298
+data_dir /home/ljj/3-biaffine-taketurn/data/ud
+train_files /home/ljj/3-biaffine-taketurn/data/ud/ch-ud-train.conllu:/home/ljj/3-biaffine-taketurn/data/ud/vi-ud-train.conllu
+dev_files /home/ljj/3-biaffine-taketurn/data/ud/vi-ud-dev.conllu
+test_files /home/ljj/3-biaffine-taketurn/data/ud/ch-ud-train.conllu:/home/ljj/3-biaffine-taketurn/data/ud/vi-ud-test.conllu
+unlabel_train_files /home/liying/parser/data/ud/unlabal/vi-unlabel-train.txt
+is_dictionary_exist 1
+train_max_eval_num 1000
+save_model_after_eval_num 1
+train_stop_after_eval_num_no_improve 100
+eval_every_update_step_num 112
+lstm_layer_num 3
+word_emb_dim 100
+tag_emb_dim 100
+domain_emb_dim 8
+domain_size 4
+emb_dropout_ratio 0.33
+lstm_hidden_dim 400
+lstm_input_dropout_ratio 0.33
+lstm_hidden_dropout_ratio_for_next_timestamp 0.33
+mlp_output_dim_arc 500
+mlp_output_dim_rel 100
+mlp_input_dropout_ratio 0.33
+mlp_output_dropout_ratio 0.33
+learning_rate 1e-4
+decay .75
+decay_steps 5000
+beta_1 .9
+beta_2 .98
+epsilon 1e-12
+clip 5.0
+adversary_lambda_loss 1
+diff_bate_loss 0.01
+random_seeds =  [1709642773, 75699618, 456974259, 718500191]
+Loading dict words done: 8795 keys; unknown-id=1
+Loading dict chars done: 2820 keys; unknown-id=1
+Loading dict postags done: 19 keys; unknown-id=1
+Loading dict labels done: 44 keys; unknown-id=-1
+Loading dict ext_words done: 372849 keys; unknown-id=1
+self._file_name_short urn_data_ud_ch-ud-train.conllu
+self._domain_id 1
+Reading urn_data_ud_ch-ud-train.conllu done: 3995 instances
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  0 218 11 5 0
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  1 239 13 6 5
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  2 148 14 4 11
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  3 165 15 5 15
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  4 166 16 5 20
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  5 217 17 7 25
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  6 180 18 6 32
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  7 169 19 6 38
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  8 153 20 6 44
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  9 146 21 6 50
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  10 148 22 6 56
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  11 144 23 6 62
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  12 143 24 7 68
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  13 124 25 6 75
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  14 130 26 7 81
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  15 121 27 6 88
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  16 95 28 5 94
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  17 102 29 6 99
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  18 97 30 6 105
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  19 88 31 5 111
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  20 76 32 5 116
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  21 77 33 5 121
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  22 83 34 6 126
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  23 61 35 4 132
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  24 98 37 7 136
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  25 54 38 4 143
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  26 90 40 7 147
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  27 81 42 7 154
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  28 64 44 6 161
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  29 59 46 5 167
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  30 47 48 4 172
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  31 52 51 5 176
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  32 40 55 4 181
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  33 42 60 5 185
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  34 31 66 4 190
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  35 30 74 4 194
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  36 17 99 3 198
+urn_data_ud_ch-ud-train.conllu can provide 201 batches in total with 37 buckets
+self._file_name_short turn_data_ud_vi-ud-test.conllu
+self._domain_id 2
+Reading turn_data_ud_vi-ud-test.conllu done: 799 instances
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  0 170 10 4 0
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  1 110 13 3 4
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  2 89 15 3 7
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  3 100 17 3 10
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  4 86 19 3 13
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  5 67 21 3 16
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  6 77 23 3 19
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  7 58 25 3 22
+i, inst_num, max_len, batch_num_to_provide, batch_num_total =  8 42 26 2 25
+turn_data_ud_vi-ud-test.conllu can provide 27 batches in total with 9 buckets
+numeralizing [and pad if use-bucket] all instances in all datasets
+init models
+100 768
+Orthogonal pretrainer loss: 1.16e-28
+Some weights of XLMRobertaForMaskedLM were not initialized from the model checkpoint at /home/ljj/xlm-roberta-base and are newly initialized: ['lm_head.decoder.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of XLMRobertaForMaskedLM were not initialized from the model checkpoint at /home/ljj/xlm-roberta-base and are newly initialized: ['lm_head.decoder.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+2820
+------load fasttext model-------
+load fasttext_zh success!
+loed fasttext_vi success!
+------Wechsel initialization is running------
+source and target dimension's min_dim=300
+align_matrix has got, its shape is (300, 300)
+------Wechsel initialization is complete!------
+1600 600
+Orthogonal pretrainer loss: 5.00e+02
+1600 600
+Orthogonal pretrainer loss: 5.00e+02
+1600 1200
+Orthogonal pretrainer loss: 2.00e+02
+1600 1200
+Orthogonal pretrainer loss: 2.00e+02
+1600 1200
+Orthogonal pretrainer loss: 2.00e+02
+1600 1200
+Orthogonal pretrainer loss: 2.00e+02
+1200 800
+Orthogonal pretrainer loss: 2.00e+02
+1 is running
+5 800
+Orthogonal pretrainer loss: 4.18e+06
+2 is running
+3 is running
+Trying to load model from: ./models-298/
+Load model ./models-298/ done.
+urn_data_ud_ch-ud-train.conllu
+<class 'torch.Tensor'> torch.Size([45, 31])
+parser loss: tensor(0.4646, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(105.3092, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 0
+<class 'torch.Tensor'> torch.Size([89, 36])
+parser loss: tensor(0.4122, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.2405, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 1
+<class 'torch.Tensor'> torch.Size([133, 36])
+parser loss: tensor(0.5461, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(105.9988, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 2
+<class 'torch.Tensor'> torch.Size([177, 37])
+parser loss: tensor(0.4861, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(105.9711, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 3
+<class 'torch.Tensor'> torch.Size([219, 37])
+parser loss: tensor(0.4989, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(104.5473, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 4
+<class 'torch.Tensor'> torch.Size([259, 37])
+parser loss: tensor(0.6430, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.7208, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 5
+<class 'torch.Tensor'> torch.Size([299, 37])
+parser loss: tensor(0.5386, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(104.9505, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 6
+<class 'torch.Tensor'> torch.Size([339, 37])
+parser loss: tensor(0.6674, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.2225, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 7
+<class 'torch.Tensor'> torch.Size([379, 40])
+parser loss: tensor(0.6508, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.3772, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 8
+<class 'torch.Tensor'> torch.Size([419, 40])
+parser loss: tensor(0.6277, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(104.8371, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 9
+<class 'torch.Tensor'> torch.Size([458, 40])
+parser loss: tensor(0.6768, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.2198, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 10
+<class 'torch.Tensor'> torch.Size([495, 41])
+parser loss: tensor(0.4538, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(94.7115, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 11
+<class 'torch.Tensor'> torch.Size([532, 41])
+parser loss: tensor(0.6674, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.0687, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 12
+<class 'torch.Tensor'> torch.Size([569, 42])
+parser loss: tensor(0.5910, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(96.3063, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 13
+<class 'torch.Tensor'> torch.Size([606, 42])
+parser loss: tensor(0.4746, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(102.7232, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 14
+<class 'torch.Tensor'> torch.Size([639, 42])
+parser loss: tensor(0.6025, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(95.3262, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 15
+<class 'torch.Tensor'> torch.Size([672, 44])
+parser loss: tensor(0.6170, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(102.9762, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 16
+<class 'torch.Tensor'> torch.Size([705, 44])
+parser loss: tensor(0.5326, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(96.9574, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 17
+<class 'torch.Tensor'> torch.Size([738, 44])
+parser loss: tensor(0.5022, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.4834, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 18
+<class 'torch.Tensor'> torch.Size([771, 44])
+parser loss: tensor(0.5565, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(102.9675, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 19
+<class 'torch.Tensor'> torch.Size([805, 44])
+parser loss: tensor(0.6614, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.1019, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 20
+<class 'torch.Tensor'> torch.Size([839, 44])
+parser loss: tensor(0.5909, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(102.8457, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 21
+<class 'torch.Tensor'> torch.Size([873, 45])
+parser loss: tensor(0.5518, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.6781, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 22
+<class 'torch.Tensor'> torch.Size([907, 45])
+parser loss: tensor(0.5614, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.4026, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 23
+<class 'torch.Tensor'> torch.Size([937, 45])
+parser loss: tensor(0.5431, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.9904, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 24
+<class 'torch.Tensor'> torch.Size([968, 46])
+parser loss: tensor(0.6155, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.9908, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 25
+<class 'torch.Tensor'> torch.Size([999, 48])
+parser loss: tensor(0.5760, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(97.9977, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 26
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6092, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.4615, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 27
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.5941, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.0017, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 28
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.4647, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.8456, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 29
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.4936, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.9678, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 30
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6493, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(94.7981, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 31
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.5504, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(105.6711, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 32
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8064, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.0905, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 33
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6991, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(96.8852, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 34
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7511, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.0101, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 35
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7929, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(103.4631, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 36
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8320, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.9274, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 37
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.5998, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.8311, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 38
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8578, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(97.9669, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 39
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6335, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(103.1080, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 40
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7137, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.8709, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 41
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.5638, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.3867, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 42
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.5876, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.2614, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 43
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.4521, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.0146, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 44
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8085, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.3309, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 45
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6167, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.7045, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 46
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8204, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(102.7638, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 47
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.5874, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.5480, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 48
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8509, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(102.6793, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 49
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6839, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(102.5619, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 50
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6674, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.7095, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 51
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7894, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.0791, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 52
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.5845, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.5917, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 53
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7443, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(104.5121, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 54
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8008, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(96.8598, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 55
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6543, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(95.1199, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 56
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.4477, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.1181, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 57
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6925, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(95.3794, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 58
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8240, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(102.5636, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 59
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7590, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.9076, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 60
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6719, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(103.8198, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 61
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8052, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.8948, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 62
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7026, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.8036, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 63
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7272, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(90.0528, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 64
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(1.0685, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.0325, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 65
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7733, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.6565, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 66
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7546, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(96.8142, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 67
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7184, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(95.7472, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 68
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6176, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.6247, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 69
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6559, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(95.8324, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 70
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7475, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.6708, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 71
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8353, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(95.2072, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 72
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8368, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.0392, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 73
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9092, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.8090, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 74
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8344, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(102.2422, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 75
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7539, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.4774, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 76
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7705, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.2222, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 77
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7297, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(92.8348, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 78
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8829, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.3670, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 79
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6285, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.7602, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 80
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7477, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(95.3111, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 81
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7935, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(97.3428, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 82
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6334, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(105.5628, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 83
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7160, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(103.6407, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 84
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9627, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(95.3704, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 85
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8706, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(102.1790, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 86
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6324, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(94.0093, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 87
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7110, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.9080, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 88
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7816, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.7606, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 89
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7966, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(102.6890, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 90
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7103, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(103.1463, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 91
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6062, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.2677, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 92
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7892, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(96.0922, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 93
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7499, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.6258, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 94
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8574, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(105.0055, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 95
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8676, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.6207, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 96
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8925, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.5119, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 97
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7743, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(97.7502, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 98
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7640, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.4680, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 99
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(1.1226, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.6209, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 100
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6879, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(97.3862, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 101
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7799, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(90.5227, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 102
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8325, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(102.6429, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 103
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8562, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(96.0494, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 104
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9652, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(96.2087, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 105
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6764, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(92.8431, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 106
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8608, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.2486, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 107
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8337, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.9525, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 108
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9699, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(95.6369, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 109
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(1.0451, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(91.4125, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 110
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8783, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.8410, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 111
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8751, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(93.9097, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 112
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(1.0336, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(97.9935, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 113
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7161, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(102.7571, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 114
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6773, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.7315, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 115
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7601, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.4815, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 116
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8118, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(96.7702, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 117
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8642, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.7812, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 118
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7929, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.0105, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 119
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(1.0650, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(89.4310, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 120
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7230, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.1158, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 121
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7774, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(97.0924, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 122
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9962, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.9777, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 123
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8142, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.9992, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 124
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(1.0130, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(95.0758, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 125
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7456, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.7138, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 126
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9475, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(102.2858, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 127
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(1.0935, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(104.1993, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 128
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8349, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(94.5723, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 129
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7960, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.0267, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 130
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7000, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.5591, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 131
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8247, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(103.4490, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 132
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7813, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.1082, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 133
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7780, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.9270, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 134
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(1.0810, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(103.0994, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 135
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8702, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(97.9729, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 136
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8430, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.2248, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 137
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9932, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(96.9000, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 138
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8536, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(96.9061, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 139
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9850, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(97.7164, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 140
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7515, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(93.7966, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 141
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8926, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(103.0084, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 142
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9761, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(97.0539, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 143
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8909, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.6834, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 144
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9530, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.2173, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 145
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8015, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(95.6493, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 146
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8489, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(92.1454, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 147
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8522, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(94.6300, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 148
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7054, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(96.9844, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 149
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8673, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(94.9794, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 150
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8029, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(96.4314, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 151
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8699, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(94.7913, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 152
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8999, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.6895, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 153
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(1.0392, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.1863, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 154
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7264, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(95.8372, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 155
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9301, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.1075, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 156
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8815, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.7839, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 157
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9527, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(97.4160, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 158
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8186, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(94.8005, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 159
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6669, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.6603, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 160
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8692, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.4306, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 161
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9652, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(96.8058, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 162
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9356, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.9610, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 163
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8103, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(105.9034, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 164
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.5283, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.4006, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 165
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7086, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.3651, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 166
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8545, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.7298, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 167
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9199, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(94.5481, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 168
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9003, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(95.4384, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 169
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9629, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.7313, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 170
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8234, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(95.1987, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 171
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9785, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(97.9972, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 172
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7930, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(96.6564, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 173
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8792, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(97.2209, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 174
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9234, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(97.3312, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 175
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(1.1830, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(97.3484, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 176
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9729, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(102.0225, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 177
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8350, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(94.8887, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 178
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9535, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(97.7457, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 179
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.6807, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(96.8341, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 180
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.7728, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(103.3921, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 181
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(1.0770, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.6189, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 182
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8816, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(99.8653, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 183
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(1.0331, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(102.6445, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 184
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(1.0646, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(96.6884, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 185
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8781, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(103.7144, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 186
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(1.0064, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.8356, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 187
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9268, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.2192, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 188
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8972, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.2988, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 189
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9351, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.2166, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 190
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9147, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(100.0963, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 191
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9428, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(95.1637, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 192
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9409, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(96.2008, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 193
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9660, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(94.6991, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 194
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8368, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(101.4071, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 195
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9040, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(102.1544, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 196
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.9866, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(98.8488, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 197
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(1.0110, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(97.1090, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 198
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(0.8684, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(92.7964, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 199
+<class 'torch.Tensor'> torch.Size([1030, 48])
+parser loss: tensor(1.0483, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(96.7488, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating ch: Batch 200
+one_batch is none urn_data_ud_ch-ud-train.conllu
+Evaluating ch: Batch 201
+urn_data_ud_ch-ud-train.conllu(  298): loss=20082.791 las=75.665, uas=82.579, 196942 (196942) words, 7990 sentences, time=227.839 [2024-03-05, 20:50:01]
+turn_data_ud_vi-ud-test.conllu
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.24s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.24s/it]
+Matching token found for 894 of 989 tokens.
+parser loss: tensor(0.9630, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(37.6415, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 0
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.14s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.14s/it]
+Matching token found for 820 of 903 tokens.
+parser loss: tensor(1.1512, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(48.0857, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 1
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.33s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.33s/it]
+Matching token found for 984 of 1075 tokens.
+parser loss: tensor(0.7928, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(42.3238, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 2
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.27s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.27s/it]
+Matching token found for 904 of 984 tokens.
+parser loss: tensor(0.8343, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(44.7754, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 3
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.32s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.32s/it]
+Matching token found for 953 of 1036 tokens.
+parser loss: tensor(1.2723, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(35.9765, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 4
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.22s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.22s/it]
+Matching token found for 876 of 962 tokens.
+parser loss: tensor(1.2407, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(39.2182, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 5
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.27s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.27s/it]
+Matching token found for 927 of 1008 tokens.
+parser loss: tensor(1.0850, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(39.1307, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 6
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.50s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.50s/it]
+Matching token found for 1142 of 1230 tokens.
+parser loss: tensor(0.9781, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(35.7042, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 7
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.27s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.27s/it]
+Matching token found for 948 of 1020 tokens.
+parser loss: tensor(1.0387, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(37.5769, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 8
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.20s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.20s/it]
+Matching token found for 883 of 957 tokens.
+parser loss: tensor(0.9378, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(31.5357, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 9
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.71s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.71s/it]
+Matching token found for 1325 of 1428 tokens.
+parser loss: tensor(1.2092, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(37.9739, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 10
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.45s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.45s/it]
+Matching token found for 1096 of 1190 tokens.
+parser loss: tensor(1.0572, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(39.0526, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 11
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.44s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.44s/it]
+Matching token found for 1092 of 1184 tokens.
+parser loss: tensor(1.4435, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(33.6429, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 12
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.33s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.33s/it]
+Matching token found for 995 of 1073 tokens.
+parser loss: tensor(1.4684, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(36.1054, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 13
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.43s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.43s/it]
+Matching token found for 1076 of 1160 tokens.
+parser loss: tensor(1.4410, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(33.1505, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 14
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.29s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.29s/it]
+Matching token found for 957 of 1036 tokens.
+parser loss: tensor(1.5038, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(35.8652, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 15
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.25s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.25s/it]
+Matching token found for 966 of 1035 tokens.
+parser loss: tensor(1.6490, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(36.9021, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 16
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.16s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.16s/it]
+Matching token found for 834 of 897 tokens.
+parser loss: tensor(1.5224, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(37.8651, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 17
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.05s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.05s/it]
+Matching token found for 756 of 819 tokens.
+parser loss: tensor(1.4859, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(32.0430, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 18
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.47s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.47s/it]
+Matching token found for 1122 of 1196 tokens.
+parser loss: tensor(1.3640, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(32.7869, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 19
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.50s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.50s/it]
+Matching token found for 1139 of 1222 tokens.
+parser loss: tensor(1.5232, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(39.0215, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 20
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.45s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.45s/it]
+Matching token found for 1092 of 1175 tokens.
+parser loss: tensor(1.6712, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(37.5629, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 21
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.20s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.20s/it]
+Matching token found for 891 of 960 tokens.
+parser loss: tensor(1.3973, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(33.9140, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 22
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.09s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.09s/it]
+Matching token found for 781 of 840 tokens.
+parser loss: tensor(1.2257, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(31.0931, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 23
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.16s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.16s/it]
+Matching token found for 855 of 918 tokens.
+parser loss: tensor(1.4595, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(35.8988, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 24
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.36s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.36s/it]
+Matching token found for 989 of 1071 tokens.
+parser loss: tensor(1.5033, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(40.4381, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 25
+tensor([[   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,   30,    3,    0],
+        ...,
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0],
+        [   3, 4426,    9,  ...,    0,    0,    0]], device='cuda:0')
+<class 'torch.Tensor'> torch.Size([1030, 48])
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.38s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.38s/it]Matching token found for 1051 of 1134 tokens.
+parser loss: tensor(1.6108, device='cuda:0', grad_fn=<DivBackward0>)
+adversary loss: tensor(37.3862, device='cuda:0', grad_fn=<MulBackward0>)
+Evaluating vi: Batch 26
+one_batch is none turn_data_ud_vi-ud-test.conllu
+Evaluating vi: Batch 27
+urn_data_ud_vi-ud-train.conllu(  298): loss=1037.500 las=68.984, uas=76.807, 23878 (23878) words, 1598 sentences, time=114.504 [2024-03-05, 20:51:56]
+
